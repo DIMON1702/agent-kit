@@ -1,0 +1,16 @@
+# Paths that decide what passes, what runs, and what reviewers look for.
+# Takes effect only if branch rules require a code-owner review.
+# Replace @OWNER with your GitHub user or team.
+
+/.github/              @OWNER
+/.claude/              @OWNER
+/scripts/check.sh      @OWNER
+/Makefile              @OWNER
+/REVIEW.md             @OWNER
+/tests/acceptance/     @OWNER
+/pyproject.toml        @OWNER
+/uv.lock               @OWNER
+
+# Risky areas: changes here need the "risky" review tier.
+# /migrations/         @OWNER
+# /src/*/auth/         @OWNER

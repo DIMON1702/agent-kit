@@ -1,0 +1,14 @@
+{
+  "name": "agent-kit",
+  "description": "Personal agentic development kit: phase workflow, specialised subagents, guardrail hooks",
+  "owner": {
+    "name": "Dmytro Bilichenko"
+  },
+  "plugins": [
+    {
+      "name": "devflow",
+      "source": "./plugins/devflow",
+      "description": "Idea → spec → plan → tests → implement → verify → review → release → retro, with subagents and hooks"
+    }
+  ]
+}

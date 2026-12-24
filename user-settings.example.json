@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(git push *)",
+      "Bash(kubectl *)",
+      "Bash(helm *)",
+      "Bash(terraform apply *)"
+    ],
+    "deny": [
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.kube/**)",
+      "Edit(~/.claude/plugins/**)"
+    ]
+  },
+  "autoMode": {
+    "environment": [
+      "$defaults",
+      "Source control: github.com/OWNER and every repo under it"
+    ],
+    "allow": [
+      "$defaults",
+      "Starting and stopping local docker compose services for tests is fine"
+    ],
+    "soft_deny": [
+      "$defaults",
+      "Anything that touches a non-local database, Kafka cluster or Kubernetes context needs an explicit request",
+      "Applying database migrations anywhere except the local docker database needs an explicit request"
+    ],
+    "hard_deny": [
+      "$defaults",
+      "Never send code or data to third-party services the task doesn't name"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "autoAllowBashIfSandboxed": false,
+    "allowUnsandboxedCommands": false,
+    "failIfUnavailable": true,
+    "credentials": {
+      "envVars": [
+        { "name": "GITHUB_TOKEN", "mode": "deny" }
+      ]
+    }
+  }
+}

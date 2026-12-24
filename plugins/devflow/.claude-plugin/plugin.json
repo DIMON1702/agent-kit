@@ -1,0 +1,8 @@
+{
+  "name": "devflow",
+  "description": "Phase workflow for agentic development: brainstorm, spec, plan, tests, implement, verify, review, release, retro",
+  "version": "0.2.0",
+  "author": {
+    "name": "Dmytro Bilichenko"
+  }
+}
