@@ -2,7 +2,6 @@
 name: quick
 description: Small, clear, reversible change without the full task flow - sanity-check the request, reproduce with a failing test, fix, check, commit. For bug fixes and small tweaks.
 argument-hint: <what to change, in your own words>
-disable-model-invocation: true
 ---
 Change: $ARGUMENTS
 

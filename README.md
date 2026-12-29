@@ -98,6 +98,8 @@ cd ~/code/my-service
 | — | `/devflow:status` | де задача і що далі | — | — |
 | — | `/devflow:harvest` | раз на кілька тижнів: повторювані баги в останніх 50 PR | обираєте, що впровадити | HARVEST-<дата>.md |
 
+Фази не обов'язково запускати вручну: Claude може сам почати ту, що підходить до задачі, і так само зупиниться там, де потрібне ваше затвердження. Лише вручну запускаються `/devflow:release`, `/devflow:retro` і `/devflow:harvest`.
+
 `/devflow:grill` можна запускати і з вільним текстом, без задачі: `/devflow:grill хочу перевести нотифікації на Kafka`.
 
 ## Критичний аналіз запитів
@@ -165,7 +167,7 @@ Ask me before anything that leaves the repo, like a deploy or a message. Open a 
 - Інший стек: змініть рецепти в Makefile, назви цілей лишіть.
 - Інша папка acceptance-тестів: `DEVFLOW_ACCEPTANCE_DIR=tests/e2e`.
 - Режим Stop-перевірки: `DEVFLOW_STOP_CHECK=fast` (типово), `full` або `off`, наприклад `DEVFLOW_STOP_CHECK=off claude`.
-- Потрібні `bash`, `git`, `jq`, `make`.
+- Потрібні `bash`, `git`, `jq`, `make`. Без `jq` або `make` частина hooks мовчки нічого не робить. На Windows: Git for Windows, `winget install jqlang.jq`, `winget install ezwinports.make`.
 
 ## Ліцензія
 

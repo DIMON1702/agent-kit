@@ -2,6 +2,12 @@
 
 Bump `version` in `plugins/devflow/.claude-plugin/plugin.json` with every change to the plugin, or projects keep their cached copy.
 
+## 0.2.1 — 2026-12-29
+
+Plugin
+- Claude can now start the phase skills itself when they fit the task: `disable-model-invocation` is removed from all of them except `release`, `retro` and `harvest`. The approval stops inside the phases are unchanged. Cost: the descriptions of these 11 skills are now in the context of every session.
+- Fix: `protect-acceptance-tests` did not recognise Windows paths (`C:\repo\...`) and let edits to committed acceptance tests through.
+
 ## 0.2.0 — 2026-12-18
 Follows Anthropic's "Rethinking Claude Code best practices" (2026-12-16): best practice moves from the prompt to the setup.
 

@@ -2,7 +2,6 @@
 name: brainstorm
 description: Explore the problem and compare solution options with the user, stress-tested by the architect subagent. Produces OPTIONS.md and an ADR for the chosen direction.
 argument-hint: [task-folder]
-disable-model-invocation: true
 ---
 Task folder: `docs/tasks/$ARGUMENTS` if an argument was given, otherwise the folder named in `docs/tasks/CURRENT`. If neither exists, stop and suggest `/devflow:start`.
 

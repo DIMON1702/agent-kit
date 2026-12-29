@@ -2,7 +2,6 @@
 name: plan
 description: Research the code and write PLAN.md - small ordered steps, each with its own check. For large tasks also feature_list.json. Needs an approved SPEC.md.
 argument-hint: [task-folder]
-disable-model-invocation: true
 ---
 Task folder: `docs/tasks/$ARGUMENTS` if given, else the one in `docs/tasks/CURRENT`. Stop if SPEC.md is missing or not `Status: approved`.
 

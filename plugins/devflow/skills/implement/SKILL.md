@@ -2,7 +2,6 @@
 name: implement
 description: Implement the approved plan step by step - change, run the step's check, fix, commit on green, log progress. Resumable across sessions.
 argument-hint: [task-folder] [step-number]
-disable-model-invocation: true
 ---
 Task folder: from the first argument if it names a folder in `docs/tasks/`, else `docs/tasks/CURRENT`. Optional step number to start from.
 

@@ -2,7 +2,6 @@
 name: start
 description: Start a new task. Creates the task folder with IDEA.md, points docs/tasks/CURRENT at it and opens a branch.
 argument-hint: <short-slug> <problem in your own words>
-disable-model-invocation: true
 ---
 Start a new task from: $ARGUMENTS
 

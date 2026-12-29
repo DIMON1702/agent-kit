@@ -4,13 +4,24 @@
 # A person can still edit them by hand, or start a session with DEVFLOW_UNLOCK_TESTS=1.
 set -uo pipefail
 
+# On Windows, Claude Code passes paths like C:\repo\file. Convert them to the /c/repo/file form,
+# so the prefix checks below work. Elsewhere there is no cygpath and the path stays as it is.
+to_posix() {
+  if command -v cygpath >/dev/null 2>&1; then
+    cygpath -u "$(cygpath -m "$1")"
+  else
+    printf '%s\n' "$1"
+  fi
+}
+
 input="$(cat)"
 [ "${DEVFLOW_UNLOCK_TESTS:-0}" = "1" ] && exit 0
-project="${CLAUDE_PROJECT_DIR:-$(pwd)}"
+project="$(to_posix "${CLAUDE_PROJECT_DIR:-$(pwd)}")"
 dir="${DEVFLOW_ACCEPTANCE_DIR:-tests/acceptance}"
 
 file="$(printf '%s' "$input" | jq -r '.tool_input.file_path // .tool_input.notebook_path // empty' 2>/dev/null)"
 [ -n "$file" ] || exit 0
+file="$(to_posix "$file")"
 
 case "$file" in
   "$project"/*) rel="${file#"$project"/}" ;;
