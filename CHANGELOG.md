@@ -6,7 +6,6 @@ Bump `version` in `plugins/devflow/.claude-plugin/plugin.json` with every change
 
 Plugin
 - Claude can now start the phase skills itself when they fit the task: `disable-model-invocation` is removed from all of them except `release`, `retro` and `harvest`. The approval stops inside the phases are unchanged. Cost: the descriptions of these 11 skills are now in the context of every session.
-- `/devflow:status` no longer sets `model: haiku`, so that calling it in the middle of a task doesn't change the model for the work that follows.
 - Fix: `protect-acceptance-tests` did not recognise Windows paths (`C:\repo\...`) and let edits to committed acceptance tests through.
 
 ## 0.2.0 — 2026-12-18
