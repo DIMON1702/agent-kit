@@ -2,7 +2,6 @@
 name: verify
 description: Full verification with evidence - scripts/check.sh plus the running app exercised against every acceptance criterion, by the verifier subagent. Produces VERIFY.md.
 argument-hint: [task-folder]
-disable-model-invocation: true
 ---
 Task folder: `docs/tasks/$ARGUMENTS` if given, else the one in `docs/tasks/CURRENT`.
 

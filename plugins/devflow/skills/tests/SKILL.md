@@ -2,7 +2,6 @@
 name: tests
 description: Write failing acceptance tests for every criterion and edge case before implementation, stop for the user's review, then commit them so they become the locked contract.
 argument-hint: [task-folder]
-disable-model-invocation: true
 ---
 Task folder: `docs/tasks/$ARGUMENTS` if given, else the one in `docs/tasks/CURRENT`. Stop if PLAN.md is not `Status: approved`.
 

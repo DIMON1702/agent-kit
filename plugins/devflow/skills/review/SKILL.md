@@ -2,7 +2,6 @@
 name: review
 description: One round of independent review - correctness and security by fresh read-only subagents, each finding double-checked, then fix the confirmed ones. Produces FINDINGS.md.
 argument-hint: [task-folder] [base-branch]
-disable-model-invocation: true
 ---
 Task folder: from the first argument if it names a folder in `docs/tasks/`, else `docs/tasks/CURRENT`. Base branch: second argument, else `main`.
 

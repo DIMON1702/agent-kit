@@ -2,7 +2,6 @@
 name: grill
 description: Optional deep questioning of an idea or plan - one question at a time until nothing that would change what gets built is unclear, challenging weak answers, then a confirmed summary. For big or fuzzy tasks; skip it for small fixes.
 argument-hint: [task-folder | the idea in your own words]
-disable-model-invocation: true
 ---
 Subject: if $ARGUMENTS names a folder in `docs/tasks/`, that task; if it is free text, that idea; if empty, the task in `docs/tasks/CURRENT`. For a task, read whichever of IDEA.md, OPTIONS.md, SPEC.md exist.
 

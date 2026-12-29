@@ -2,8 +2,6 @@
 name: status
 description: Show where the current task stands - phase, approvals, last progress, next command. Cheap; use at the start of a session.
 argument-hint: [task-folder]
-disable-model-invocation: true
-model: haiku
 ---
 Task folder: `docs/tasks/$ARGUMENTS` if given, else the one in `docs/tasks/CURRENT`. If there is none, list `docs/tasks/` and suggest `/devflow:start`.
 

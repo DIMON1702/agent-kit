@@ -2,7 +2,6 @@
 name: spec
 description: Turn the chosen direction into SPEC.md with testable acceptance criteria, edge cases and explicit out-of-scope.
 argument-hint: [task-folder]
-disable-model-invocation: true
 ---
 Task folder: `docs/tasks/$ARGUMENTS` if given, else the one in `docs/tasks/CURRENT`.
 
